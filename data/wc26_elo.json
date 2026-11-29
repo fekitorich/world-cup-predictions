@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 01:53 UTC",
+ "generated": "2026-11-29 13:56 UTC",
  "method": "Elo (margin-aware K) -> Poisson goals map -> same DC grid; structurally independent second opinion, display-only",
  "params": {
   "K": 64.0,
