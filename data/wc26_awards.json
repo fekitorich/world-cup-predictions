@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 16:10 UTC",
+  "generated": "2026-12-09 05:21 UTC",
   "method": "Boot/nation: Binomial player-share model over the 100k simulated tournaments; shares from international goals 2024-26. Glove: heuristic rank (reach-final prob x defensive record). Ball: Polymarket prices only.",
   "golden_boot": [
     {
@@ -7,16 +7,16 @@
       "team": "England",
       "intl_goals_24_26": 19,
       "exp_goals": 3.81,
-      "p_model": 0.2033,
+      "p_model": 0.2025,
       "market": 0.125,
-      "edge": 0.0783
+      "edge": 0.0775
     },
     {
       "player": "J. David",
       "team": "Canada",
       "intl_goals_24_26": 11,
-      "exp_goals": 3.07,
-      "p_model": 0.097,
+      "exp_goals": 3.08,
+      "p_model": 0.0985,
       "market": null,
       "edge": null
     },
@@ -25,52 +25,52 @@
       "team": "Spain",
       "intl_goals_24_26": 17,
       "exp_goals": 2.73,
-      "p_model": 0.0785,
+      "p_model": 0.0802,
       "market": 0.075,
-      "edge": 0.0035
+      "edge": 0.0052
     },
     {
       "player": "Kylian Mbappé",
       "team": "France",
       "intl_goals_24_26": 10,
       "exp_goals": 2.62,
-      "p_model": 0.07,
+      "p_model": 0.0696,
       "market": 0.145,
-      "edge": -0.075
+      "edge": -0.0754
     },
     {
       "player": "Lautaro Martínez",
       "team": "Argentina",
       "intl_goals_24_26": 16,
-      "exp_goals": 2.62,
-      "p_model": 0.0647,
+      "exp_goals": 2.61,
+      "p_model": 0.0637,
       "market": 0.0225,
-      "edge": 0.0422
+      "edge": 0.0412
     },
     {
       "player": "E. Haaland",
       "team": "Norway",
       "intl_goals_24_26": 30,
       "exp_goals": 2.3,
-      "p_model": 0.0523,
+      "p_model": 0.0531,
       "market": 0.055,
-      "edge": -0.0027
+      "edge": -0.0019
     },
     {
       "player": "Cristiano Ronaldo",
       "team": "Portugal",
       "intl_goals_24_26": 15,
       "exp_goals": 2.1,
-      "p_model": 0.0383,
+      "p_model": 0.0372,
       "market": 0.0435,
-      "edge": -0.0052
+      "edge": -0.0063
     },
     {
       "player": "R. Jiménez",
       "team": "Mexico",
       "intl_goals_24_26": 10,
       "exp_goals": 2.13,
-      "p_model": 0.032,
+      "p_model": 0.0315,
       "market": null,
       "edge": null
     },
@@ -79,27 +79,18 @@
       "team": "Argentina",
       "intl_goals_24_26": 13,
       "exp_goals": 2.12,
-      "p_model": 0.0299,
+      "p_model": 0.0293,
       "market": 0.0415,
-      "edge": -0.0116
+      "edge": -0.0122
     },
     {
       "player": "Brahim Díaz",
       "team": "Morocco",
       "intl_goals_24_26": 13,
       "exp_goals": 1.86,
-      "p_model": 0.0221,
+      "p_model": 0.022,
       "market": 0.0125,
-      "edge": 0.0096
-    },
-    {
-      "player": "F. Wirtz",
-      "team": "Germany",
-      "intl_goals_24_26": 11,
-      "exp_goals": 1.78,
-      "p_model": 0.0184,
-      "market": null,
-      "edge": null
+      "edge": 0.0095
     },
     {
       "player": "M. Olise",
@@ -111,6 +102,15 @@
       "edge": -0.0298
     },
     {
+      "player": "F. Wirtz",
+      "team": "Germany",
+      "intl_goals_24_26": 11,
+      "exp_goals": 1.77,
+      "p_model": 0.0179,
+      "market": null,
+      "edge": null
+    },
+    {
       "player": "B. Embolo",
       "team": "Switzerland",
       "intl_goals_24_26": 11,
@@ -120,49 +120,49 @@
       "edge": null
     },
     {
+      "player": "V. Gyökeres",
+      "team": "Sweden",
+      "intl_goals_24_26": 21,
+      "exp_goals": 1.5,
+      "p_model": 0.0135,
+      "market": 0.0075,
+      "edge": 0.006
+    },
+    {
       "player": "S. Mané",
       "team": "Senegal",
       "intl_goals_24_26": 9,
       "exp_goals": 1.48,
-      "p_model": 0.0119,
+      "p_model": 0.0122,
       "market": 0.003,
-      "edge": 0.0089
-    },
-    {
-      "player": "L. Díaz",
-      "team": "Colombia",
-      "intl_goals_24_26": 13,
-      "exp_goals": 1.45,
-      "p_model": 0.0118,
-      "market": 0.0125,
-      "edge": -0.0007
-    },
-    {
-      "player": "V. Gyökeres",
-      "team": "Sweden",
-      "intl_goals_24_26": 21,
-      "exp_goals": 1.49,
-      "p_model": 0.0117,
-      "market": 0.0075,
-      "edge": 0.0042
+      "edge": 0.0092
     },
     {
       "player": "Raphinha",
       "team": "Brazil",
       "intl_goals_24_26": 6,
       "exp_goals": 1.56,
-      "p_model": 0.0111,
+      "p_model": 0.0112,
       "market": 0.0345,
-      "edge": -0.0234
+      "edge": -0.0233
+    },
+    {
+      "player": "L. Díaz",
+      "team": "Colombia",
+      "intl_goals_24_26": 13,
+      "exp_goals": 1.44,
+      "p_model": 0.0112,
+      "market": 0.0125,
+      "edge": -0.0013
     },
     {
       "player": "Vinícius Júnior",
       "team": "Brazil",
       "intl_goals_24_26": 6,
       "exp_goals": 1.57,
-      "p_model": 0.0109,
+      "p_model": 0.011,
       "market": 0.027,
-      "edge": -0.0161
+      "edge": -0.016
     },
     {
       "player": "K. De Bruyne",
@@ -177,8 +177,26 @@
       "player": "Son Heung-Min",
       "team": "South Korea",
       "intl_goals_24_26": 12,
-      "exp_goals": 1.46,
-      "p_model": 0.0089,
+      "exp_goals": 1.45,
+      "p_model": 0.0087,
+      "market": null,
+      "edge": null
+    },
+    {
+      "player": "C. Gakpo",
+      "team": "Netherlands",
+      "intl_goals_24_26": 12,
+      "exp_goals": 1.36,
+      "p_model": 0.0085,
+      "market": 0.022,
+      "edge": -0.0135
+    },
+    {
+      "player": "M. Taremi",
+      "team": "Iran",
+      "intl_goals_24_26": 7,
+      "exp_goals": 1.34,
+      "p_model": 0.0081,
       "market": null,
       "edge": null
     },
@@ -186,26 +204,8 @@
       "player": "S. Rahimi",
       "team": "Morocco",
       "intl_goals_24_26": 10,
-      "exp_goals": 1.42,
-      "p_model": 0.0081,
-      "market": null,
-      "edge": null
-    },
-    {
-      "player": "A. Ueda",
-      "team": "Japan",
-      "intl_goals_24_26": 10,
-      "exp_goals": 1.34,
-      "p_model": 0.008,
-      "market": null,
-      "edge": null
-    },
-    {
-      "player": "M. Taremi",
-      "team": "Iran",
-      "intl_goals_24_26": 7,
-      "exp_goals": 1.34,
-      "p_model": 0.008,
+      "exp_goals": 1.43,
+      "p_model": 0.0079,
       "market": null,
       "edge": null
     },
@@ -219,144 +219,144 @@
       "edge": -0.0017
     },
     {
-      "player": "C. Gakpo",
-      "team": "Netherlands",
-      "intl_goals_24_26": 12,
-      "exp_goals": 1.36,
-      "p_model": 0.0074,
-      "market": 0.022,
-      "edge": -0.0146
+      "player": "Mikel Merino",
+      "team": "Spain",
+      "intl_goals_24_26": 9,
+      "exp_goals": 1.45,
+      "p_model": 0.0075,
+      "market": null,
+      "edge": null
     }
   ],
   "top_scorer_nation": [
     {
       "team": "Spain",
-      "exp_goals": 11.97,
-      "p_model": 0.1805,
+      "exp_goals": 11.95,
+      "p_model": 0.1801,
       "market": 0.205,
-      "edge": -0.0245
+      "edge": -0.0249
     },
     {
       "team": "Argentina",
-      "exp_goals": 11.62,
-      "p_model": 0.1533,
+      "exp_goals": 11.61,
+      "p_model": 0.1543,
       "market": 0.0665,
-      "edge": 0.0868
+      "edge": 0.0878
     },
     {
       "team": "Brazil",
       "exp_goals": 11.02,
-      "p_model": 0.1194,
+      "p_model": 0.1193,
       "market": 0.095,
-      "edge": 0.0244
+      "edge": 0.0243
     },
     {
       "team": "England",
-      "exp_goals": 10.49,
+      "exp_goals": 10.48,
       "p_model": 0.0934,
       "market": 0.125,
       "edge": -0.0316
     },
     {
       "team": "France",
-      "exp_goals": 9.62,
-      "p_model": 0.0746,
+      "exp_goals": 9.64,
+      "p_model": 0.0758,
       "market": 0.165,
-      "edge": -0.0904
+      "edge": -0.0892
     },
     {
       "team": "Germany",
-      "exp_goals": 9.31,
-      "p_model": 0.0553,
+      "exp_goals": 9.28,
+      "p_model": 0.0545,
       "market": 0.115,
-      "edge": -0.0597
+      "edge": -0.0605
     },
     {
       "team": "Portugal",
-      "exp_goals": 8.71,
-      "p_model": 0.0542,
+      "exp_goals": 8.72,
+      "p_model": 0.0543,
       "market": 0.0555,
-      "edge": -0.0013
+      "edge": -0.0012
     },
     {
       "team": "Belgium",
       "exp_goals": 8.83,
-      "p_model": 0.0437,
+      "p_model": 0.0432,
       "market": 0.0405,
-      "edge": 0.0032
+      "edge": 0.0027
     },
     {
       "team": "Canada",
-      "exp_goals": 9.6,
-      "p_model": 0.0413,
+      "exp_goals": 9.62,
+      "p_model": 0.0412,
       "market": 0.004,
-      "edge": 0.0373
+      "edge": 0.0372
     },
     {
       "team": "United States",
       "exp_goals": 7.97,
-      "p_model": 0.0315,
+      "p_model": 0.0321,
       "market": 0.009,
-      "edge": 0.0225
+      "edge": 0.0231
     },
     {
       "team": "Netherlands",
-      "exp_goals": 7.28,
-      "p_model": 0.0229,
+      "exp_goals": 7.27,
+      "p_model": 0.0235,
       "market": 0.032,
-      "edge": -0.0091
+      "edge": -0.0085
     },
     {
       "team": "Switzerland",
-      "exp_goals": 8.24,
-      "p_model": 0.0189,
+      "exp_goals": 8.21,
+      "p_model": 0.0179,
       "market": 0.0135,
-      "edge": 0.0054
+      "edge": 0.0044
     },
     {
       "team": "Japan",
       "exp_goals": 6.84,
-      "p_model": 0.0177,
+      "p_model": 0.0173,
       "market": 0.0075,
-      "edge": 0.0102
-    },
-    {
-      "team": "Colombia",
-      "exp_goals": 6.54,
-      "p_model": 0.0155,
-      "market": 0.0105,
-      "edge": 0.005
+      "edge": 0.0098
     },
     {
       "team": "Mexico",
-      "exp_goals": 7.82,
-      "p_model": 0.0152,
+      "exp_goals": 7.81,
+      "p_model": 0.0155,
       "market": 0.011,
-      "edge": 0.0042
+      "edge": 0.0045
+    },
+    {
+      "team": "Morocco",
+      "exp_goals": 7.18,
+      "p_model": 0.0154,
+      "market": 0.0035,
+      "edge": 0.0119
     }
   ],
   "golden_glove": [
     {
       "player": "E. Martínez",
       "team": "Argentina",
-      "score": 0.358,
-      "p_final": 0.2865,
+      "score": 0.359,
+      "p_final": 0.2876,
       "conceded_pg": 0.3,
       "market": 0.19
     },
     {
       "player": "Unai Simón",
       "team": "Spain",
-      "score": 0.27,
-      "p_final": 0.2426,
+      "score": 0.269,
+      "p_final": 0.2424,
       "conceded_pg": 0.4,
       "market": 0.125
     },
     {
       "player": "J. Pickford",
       "team": "England",
-      "score": 0.181,
-      "p_final": 0.1815,
+      "score": 0.18,
+      "p_final": 0.1799,
       "conceded_pg": 0.5,
       "market": 0.16
     },
@@ -371,16 +371,16 @@
     {
       "player": "M. Maignan",
       "team": "France",
-      "score": 0.112,
-      "p_final": 0.157,
+      "score": 0.113,
+      "p_final": 0.1583,
       "conceded_pg": 0.9,
       "market": 0.145
     },
     {
       "player": "Alisson Becker",
       "team": "Brazil",
-      "score": 0.111,
-      "p_final": 0.1773,
+      "score": 0.112,
+      "p_final": 0.1784,
       "conceded_pg": 1.1,
       "market": 0.165
     },
@@ -388,23 +388,23 @@
       "player": "Diogo Costa",
       "team": "Portugal",
       "score": 0.087,
-      "p_final": 0.1304,
+      "p_final": 0.1301,
       "conceded_pg": 1.0,
       "market": 0.145
     },
     {
       "player": "T. Courtois",
       "team": "Belgium",
-      "score": 0.066,
-      "p_final": 0.0722,
+      "score": 0.063,
+      "p_final": 0.0697,
       "conceded_pg": 0.6,
       "market": 0.08
     },
     {
       "player": "T. Hayakawa",
       "team": "Japan",
-      "score": 0.058,
-      "p_final": 0.0643,
+      "score": 0.059,
+      "p_final": 0.0649,
       "conceded_pg": 0.6,
       "market": null
     },
@@ -412,7 +412,7 @@
       "player": "O. Baumann",
       "team": "Germany",
       "score": 0.052,
-      "p_final": 0.0676,
+      "p_final": 0.0679,
       "conceded_pg": 0.8,
       "market": 0.0245
     },
@@ -420,15 +420,15 @@
       "player": "C. Vargas",
       "team": "Colombia",
       "score": 0.045,
-      "p_final": 0.0674,
+      "p_final": 0.0676,
       "conceded_pg": 1.0,
       "market": null
     },
     {
       "player": "B. Verbruggen",
       "team": "Netherlands",
-      "score": 0.043,
-      "p_final": 0.0558,
+      "score": 0.044,
+      "p_final": 0.0566,
       "conceded_pg": 0.8,
       "market": 0.125
     },
@@ -436,7 +436,7 @@
       "player": "H. Galíndez",
       "team": "Ecuador",
       "score": 0.038,
-      "p_final": 0.0377,
+      "p_final": 0.0383,
       "conceded_pg": 0.5,
       "market": null
     },
@@ -444,7 +444,7 @@
       "player": "S. Rochet",
       "team": "Uruguay",
       "score": 0.033,
-      "p_final": 0.0468,
+      "p_final": 0.0459,
       "conceded_pg": 0.9,
       "market": 0.06
     },
@@ -452,7 +452,7 @@
       "player": "D. St. Clair",
       "team": "Canada",
       "score": 0.03,
-      "p_final": 0.0269,
+      "p_final": 0.027,
       "conceded_pg": 0.4,
       "market": null
     }
@@ -462,43 +462,43 @@
       "player": "Lamine Yamal",
       "market": 0.115,
       "team": "Spain",
-      "team_champion_p": 0.1415
+      "team_champion_p": 0.1422
     },
     {
       "player": "Kylian Mbappé",
       "market": 0.095,
       "team": "France",
-      "team_champion_p": 0.0829
+      "team_champion_p": 0.0833
     },
     {
       "player": "Michael Olise",
       "market": 0.08,
       "team": "France",
-      "team_champion_p": 0.0829
+      "team_champion_p": 0.0833
     },
     {
       "player": "Harry Kane",
       "market": 0.07,
       "team": "England",
-      "team_champion_p": 0.1043
+      "team_champion_p": 0.1028
     },
     {
       "player": "Lionel Messi",
       "market": 0.07,
       "team": "Argentina",
-      "team_champion_p": 0.1882
+      "team_champion_p": 0.1907
     },
     {
       "player": "Bruno Fernandes",
       "market": 0.065,
       "team": "Portugal",
-      "team_champion_p": 0.067
+      "team_champion_p": 0.0669
     },
     {
       "player": "Pedri",
       "market": 0.06,
       "team": "Spain",
-      "team_champion_p": 0.1415
+      "team_champion_p": 0.1422
     },
     {
       "player": "Vinícius Jr.",
@@ -510,43 +510,43 @@
       "player": "Vitinha",
       "market": 0.0375,
       "team": "Portugal",
-      "team_champion_p": 0.067
+      "team_champion_p": 0.0669
     },
     {
       "player": "Ousmane Dembélé",
       "market": 0.033,
       "team": "France",
-      "team_champion_p": 0.0829
+      "team_champion_p": 0.0833
     },
     {
       "player": "Florian Wirtz",
       "market": 0.033,
       "team": "Germany",
-      "team_champion_p": 0.028
+      "team_champion_p": 0.0285
     },
     {
       "player": "Cristiano Ronaldo",
       "market": 0.0325,
       "team": "Portugal",
-      "team_champion_p": 0.067
+      "team_champion_p": 0.0669
     },
     {
       "player": "Rayan Cherki",
       "market": 0.0265,
       "team": "France",
-      "team_champion_p": 0.0829
+      "team_champion_p": 0.0833
     },
     {
       "player": "Erling Haaland",
       "market": 0.026,
       "team": "Norway",
-      "team_champion_p": 0.0102
+      "team_champion_p": 0.0097
     },
     {
       "player": "Jude Bellingham",
       "market": 0.0255,
       "team": "England",
-      "team_champion_p": 0.1043
+      "team_champion_p": 0.1028
     }
   ],
   "prices_at": "2026-06-10 14:54 UTC"
