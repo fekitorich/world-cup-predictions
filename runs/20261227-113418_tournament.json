@@ -1,0 +1,438 @@
+{
+  "method": "100000 Monte Carlo tournaments over a 200-model bootstrap ensemble (Dixon-Coles, params {'half_life': 1000, 'friendly_w': 0.8, 'shrink': 4.0, 'rho': -0.05, 'margin_cap': 99, 'min2_boost': 1.0, 'half_split': 0.447}); official FIFA bracket incl. third-place slot constraints; anomaly model: form shock sd=0.06, KO attrition p=0.1 hit=0.04, ET fatigue 0.03",
+  "generated": "2026-12-27 11:34 UTC",
+  "teams": {
+    "Argentina": {
+      "win_group": 0.7642,
+      "r32": 0.9913,
+      "r16": 0.7177,
+      "qf": 0.5891,
+      "sf": 0.438,
+      "final": 0.2899,
+      "champion": 0.1896
+    },
+    "Spain": {
+      "win_group": 0.7504,
+      "r32": 0.9918,
+      "r16": 0.6947,
+      "qf": 0.5054,
+      "sf": 0.3757,
+      "final": 0.2465,
+      "champion": 0.1431
+    },
+    "Brazil": {
+      "win_group": 0.6137,
+      "r32": 0.9822,
+      "r16": 0.6876,
+      "qf": 0.4849,
+      "sf": 0.3111,
+      "final": 0.1783,
+      "champion": 0.1021
+    },
+    "England": {
+      "win_group": 0.7408,
+      "r32": 0.9871,
+      "r16": 0.7326,
+      "qf": 0.5085,
+      "sf": 0.3109,
+      "final": 0.1776,
+      "champion": 0.1019
+    },
+    "France": {
+      "win_group": 0.5639,
+      "r32": 0.9595,
+      "r16": 0.7227,
+      "qf": 0.4617,
+      "sf": 0.2828,
+      "final": 0.1574,
+      "champion": 0.0825
+    },
+    "Portugal": {
+      "win_group": 0.533,
+      "r32": 0.9303,
+      "r16": 0.6904,
+      "qf": 0.4353,
+      "sf": 0.2384,
+      "final": 0.1294,
+      "champion": 0.0665
+    },
+    "Morocco": {
+      "win_group": 0.3442,
+      "r32": 0.9434,
+      "r16": 0.568,
+      "qf": 0.3621,
+      "sf": 0.2001,
+      "final": 0.1003,
+      "champion": 0.0471
+    },
+    "Colombia": {
+      "win_group": 0.3507,
+      "r32": 0.8675,
+      "r16": 0.5606,
+      "qf": 0.2986,
+      "sf": 0.1479,
+      "final": 0.0689,
+      "champion": 0.0292
+    },
+    "Japan": {
+      "win_group": 0.4325,
+      "r32": 0.9001,
+      "r16": 0.4311,
+      "qf": 0.2647,
+      "sf": 0.1366,
+      "final": 0.0652,
+      "champion": 0.0284
+    },
+    "Germany": {
+      "win_group": 0.4873,
+      "r32": 0.96,
+      "r16": 0.615,
+      "qf": 0.3037,
+      "sf": 0.153,
+      "final": 0.0688,
+      "champion": 0.0282
+    },
+    "Belgium": {
+      "win_group": 0.6293,
+      "r32": 0.946,
+      "r16": 0.652,
+      "qf": 0.3591,
+      "sf": 0.1536,
+      "final": 0.0706,
+      "champion": 0.0272
+    },
+    "Netherlands": {
+      "win_group": 0.4319,
+      "r32": 0.8995,
+      "r16": 0.4176,
+      "qf": 0.2526,
+      "sf": 0.1271,
+      "final": 0.0566,
+      "champion": 0.024
+    },
+    "Uruguay": {
+      "win_group": 0.2233,
+      "r32": 0.9043,
+      "r16": 0.366,
+      "qf": 0.2089,
+      "sf": 0.1049,
+      "final": 0.0452,
+      "champion": 0.0185
+    },
+    "United States": {
+      "win_group": 0.4767,
+      "r32": 0.8678,
+      "r16": 0.5599,
+      "qf": 0.2682,
+      "sf": 0.1068,
+      "final": 0.0438,
+      "champion": 0.0158
+    },
+    "Ecuador": {
+      "win_group": 0.2846,
+      "r32": 0.8972,
+      "r16": 0.4894,
+      "qf": 0.216,
+      "sf": 0.0943,
+      "final": 0.0375,
+      "champion": 0.0142
+    },
+    "Senegal": {
+      "win_group": 0.2242,
+      "r32": 0.835,
+      "r16": 0.4686,
+      "qf": 0.2156,
+      "sf": 0.0927,
+      "final": 0.0372,
+      "champion": 0.0142
+    },
+    "Norway": {
+      "win_group": 0.2026,
+      "r32": 0.8118,
+      "r16": 0.4362,
+      "qf": 0.19,
+      "sf": 0.0776,
+      "final": 0.0293,
+      "champion": 0.0106
+    },
+    "Canada": {
+      "win_group": 0.5675,
+      "r32": 0.9781,
+      "r16": 0.6323,
+      "qf": 0.2719,
+      "sf": 0.0882,
+      "final": 0.0274,
+      "champion": 0.0083
+    },
+    "Mexico": {
+      "win_group": 0.5785,
+      "r32": 0.9396,
+      "r16": 0.5711,
+      "qf": 0.2381,
+      "sf": 0.0795,
+      "final": 0.0256,
+      "champion": 0.0081
+    },
+    "Ivory Coast": {
+      "win_group": 0.2229,
+      "r32": 0.8569,
+      "r16": 0.4178,
+      "qf": 0.1637,
+      "sf": 0.0622,
+      "final": 0.0218,
+      "champion": 0.0073
+    },
+    "Algeria": {
+      "win_group": 0.1514,
+      "r32": 0.8449,
+      "r16": 0.3047,
+      "qf": 0.1502,
+      "sf": 0.0626,
+      "final": 0.0228,
+      "champion": 0.0071
+    },
+    "Switzerland": {
+      "win_group": 0.3945,
+      "r32": 0.9551,
+      "r16": 0.5477,
+      "qf": 0.2004,
+      "sf": 0.0678,
+      "final": 0.0224,
+      "champion": 0.0069
+    },
+    "Croatia": {
+      "win_group": 0.205,
+      "r32": 0.867,
+      "r16": 0.3854,
+      "qf": 0.1442,
+      "sf": 0.0564,
+      "final": 0.019,
+      "champion": 0.0056
+    },
+    "Australia": {
+      "win_group": 0.2105,
+      "r32": 0.6893,
+      "r16": 0.336,
+      "qf": 0.1152,
+      "sf": 0.0366,
+      "final": 0.0113,
+      "champion": 0.0031
+    },
+    "South Korea": {
+      "win_group": 0.261,
+      "r32": 0.8058,
+      "r16": 0.3648,
+      "qf": 0.1098,
+      "sf": 0.0314,
+      "final": 0.009,
+      "champion": 0.0023
+    },
+    "Turkey": {
+      "win_group": 0.1931,
+      "r32": 0.6477,
+      "r16": 0.3022,
+      "qf": 0.0952,
+      "sf": 0.0273,
+      "final": 0.0077,
+      "champion": 0.0018
+    },
+    "Austria": {
+      "win_group": 0.0785,
+      "r32": 0.7073,
+      "r16": 0.2104,
+      "qf": 0.0833,
+      "sf": 0.0251,
+      "final": 0.0069,
+      "champion": 0.0017
+    },
+    "Egypt": {
+      "win_group": 0.1546,
+      "r32": 0.6822,
+      "r16": 0.2728,
+      "qf": 0.0749,
+      "sf": 0.019,
+      "final": 0.0047,
+      "champion": 0.0011
+    },
+    "Iran": {
+      "win_group": 0.1515,
+      "r32": 0.6657,
+      "r16": 0.2563,
+      "qf": 0.0672,
+      "sf": 0.0162,
+      "final": 0.004,
+      "champion": 0.0009
+    },
+    "Paraguay": {
+      "win_group": 0.1197,
+      "r32": 0.5327,
+      "r16": 0.2071,
+      "qf": 0.0554,
+      "sf": 0.0142,
+      "final": 0.0034,
+      "champion": 0.0006
+    },
+    "Sweden": {
+      "win_group": 0.0836,
+      "r32": 0.5022,
+      "r16": 0.1311,
+      "qf": 0.0416,
+      "sf": 0.0106,
+      "final": 0.0024,
+      "champion": 0.0006
+    },
+    "Uzbekistan": {
+      "win_group": 0.0621,
+      "r32": 0.4385,
+      "r16": 0.1399,
+      "qf": 0.0392,
+      "sf": 0.0103,
+      "final": 0.0022,
+      "champion": 0.0005
+    },
+    "DR Congo": {
+      "win_group": 0.0542,
+      "r32": 0.4146,
+      "r16": 0.1251,
+      "qf": 0.0334,
+      "sf": 0.0083,
+      "final": 0.0017,
+      "champion": 0.0004
+    },
+    "Tunisia": {
+      "win_group": 0.052,
+      "r32": 0.3915,
+      "r16": 0.0879,
+      "qf": 0.0244,
+      "sf": 0.0055,
+      "final": 0.0011,
+      "champion": 0.0003
+    },
+    "Czech Republic": {
+      "win_group": 0.1179,
+      "r32": 0.6091,
+      "r16": 0.1979,
+      "qf": 0.0435,
+      "sf": 0.0081,
+      "final": 0.0013,
+      "champion": 0.0002
+    },
+    "Scotland": {
+      "win_group": 0.0289,
+      "r32": 0.4255,
+      "r16": 0.1023,
+      "qf": 0.0246,
+      "sf": 0.0047,
+      "final": 0.0007,
+      "champion": 0.0001
+    },
+    "Ghana": {
+      "win_group": 0.0374,
+      "r32": 0.4727,
+      "r16": 0.097,
+      "qf": 0.0203,
+      "sf": 0.004,
+      "final": 0.0008,
+      "champion": 0.0001
+    },
+    "Cape Verde": {
+      "win_group": 0.0137,
+      "r32": 0.3115,
+      "r16": 0.0416,
+      "qf": 0.0081,
+      "sf": 0.0011,
+      "final": 0.0001,
+      "champion": 0.0
+    },
+    "South Africa": {
+      "win_group": 0.0426,
+      "r32": 0.3401,
+      "r16": 0.0725,
+      "qf": 0.0109,
+      "sf": 0.0013,
+      "final": 0.0001,
+      "champion": 0.0
+    },
+    "Haiti": {
+      "win_group": 0.0132,
+      "r32": 0.2481,
+      "r16": 0.0475,
+      "qf": 0.009,
+      "sf": 0.0012,
+      "final": 0.0002,
+      "champion": 0.0
+    },
+    "New Zealand": {
+      "win_group": 0.0647,
+      "r32": 0.4064,
+      "r16": 0.1078,
+      "qf": 0.0193,
+      "sf": 0.0031,
+      "final": 0.0004,
+      "champion": 0.0
+    },
+    "Panama": {
+      "win_group": 0.0168,
+      "r32": 0.2833,
+      "r16": 0.0391,
+      "qf": 0.0054,
+      "sf": 0.0006,
+      "final": 0.0001,
+      "champion": 0.0
+    },
+    "Bosnia and Herzegovina": {
+      "win_group": 0.026,
+      "r32": 0.4052,
+      "r16": 0.0718,
+      "qf": 0.009,
+      "sf": 0.0008,
+      "final": 0.0001,
+      "champion": 0.0
+    },
+    "Curaçao": {
+      "win_group": 0.0052,
+      "r32": 0.0828,
+      "r16": 0.0088,
+      "qf": 0.0008,
+      "sf": 0.0,
+      "final": 0.0,
+      "champion": 0.0
+    },
+    "Iraq": {
+      "win_group": 0.0093,
+      "r32": 0.1348,
+      "r16": 0.0238,
+      "qf": 0.0037,
+      "sf": 0.0004,
+      "final": 0.0,
+      "champion": 0.0
+    },
+    "Jordan": {
+      "win_group": 0.0059,
+      "r32": 0.1424,
+      "r16": 0.0173,
+      "qf": 0.0027,
+      "sf": 0.0004,
+      "final": 0.0,
+      "champion": 0.0
+    },
+    "Qatar": {
+      "win_group": 0.012,
+      "r32": 0.2358,
+      "r16": 0.0288,
+      "qf": 0.0025,
+      "sf": 0.0002,
+      "final": 0.0,
+      "champion": 0.0
+    },
+    "Saudi Arabia": {
+      "win_group": 0.0126,
+      "r32": 0.3087,
+      "r16": 0.0415,
+      "qf": 0.0078,
+      "sf": 0.001,
+      "final": 0.0001,
+      "champion": 0.0
+    }
+  }
+}
